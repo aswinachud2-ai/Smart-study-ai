@@ -1,0 +1,1 @@
+print('SmartStudy AI')
